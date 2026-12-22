@@ -29,13 +29,21 @@ A free, static, multi-page website for a **fictional bank**. It exists to test c
 
 ## Screenshots
 
-| Home | Accounts |
-|---|---|
-| ![Home page](screenshots/home.png) | ![Accounts page](screenshots/accounts.png) |
+**Home**
 
-| Loans | FAQs |
-|---|---|
-| ![Loans page](screenshots/loans.png) | ![FAQs page](screenshots/faqs.png) |
+![Home page](screenshots/home.png)
+
+**Accounts and Fixed Deposits**
+
+![Accounts page](screenshots/accounts.png)
+
+**Loans**
+
+![Loans page](screenshots/loans.png)
+
+**FAQs**
+
+![FAQs page](screenshots/faqs.png)
 
 ## Crawl it, reuse it
 
